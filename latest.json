@@ -1,15 +1,15 @@
 {
-  "version": "4.1.3",
+  "version": "4.1.4",
   "channel": "stable",
-  "tag": "v4.1.3",
-  "published_at": "2026-12-10T10:52:41Z",
-  "notes": "## 修复\r\n\r\n- 适配游戏新版本：`DrawModule.LineParent` 由公开字段改为同名属性，插件改为「属性优先、字段回退」解析，修复临摹蒙版排序在 `Update` 中每帧抛 `MissingFieldException` 导致的中断\r\n- 适配游戏新版本：删除 / 清空入口更名为 `TrackLineDeleteAndForward` / `ExecuteClearRequestFromUser`，统一经 `GameApi` 的兼容包装调用（新版优先、旧版回退），修复作品回放擦除与 F9 清空画布失效\r\n- 修复新版游戏下悬停插件界面时看不到鼠标：游戏新增的 `BrushCursor` 在指针位于画布上时会隐藏系统鼠标并改画自绘笔刷环，而插件 HUD / 提示 / 模态面板绘制在其上层；现于指针落于插件界面（或拖动 HUD）时强制显示系统鼠标，离开界面后交还游戏控制\r\n\r\n## 变更\r\n\r\n- 移除钢笔工具及其全部实现：`PenToolPatches`、`PenToolService` / `PenPath` / `PenToolPreview`、设置面板「工具」分组与 5 个配置项、`P` 切换热键、HUD 钢笔状态行、帮助面板「钢笔」分组\r\n\r\n## 文档\r\n\r\n- 《使用说明》移除钢笔工具相关章节与热键说明",
+  "tag": "v4.1.4",
+  "published_at": "2026-12-10T11:06:35Z",
+  "notes": "## 变更\r\n\r\n- 联网搜图的默认 User-Agent 由自定义插件标识改为标准桌面浏览器标识（Windows Chrome UA），避免部分图源 / CDN 拦截非浏览器 UA\r\n- 已有配置文件中的旧默认值不会自动改写；需要生效时可在 F2 设置的「联网搜图」中把 UserAgent 改回默认值，或删除配置文件重新生成",
   "platforms": {
     "windows-x64": {
-      "asset": "DGHelper_win-x64_4.1.3.zip",
-      "size": 252494915,
-      "sha256": "1376b82fdc9a34e218a6cc3d528e5036defe9185d939faab44c132685c15a334",
-      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.1.3/DGHelper_win-x64_4.1.3.zip"
+      "asset": "DGHelper_win-x64_4.1.4.zip",
+      "size": 252495655,
+      "sha256": "42946120e16af773b66c778fa6ce7ae1948bf853f65de3eda062f52b39d5ecdf",
+      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.1.4/DGHelper_win-x64_4.1.4.zip"
     }
   }
 }
