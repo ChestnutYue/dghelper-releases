@@ -1,15 +1,15 @@
 {
-  "version": "4.1.5",
+  "version": "4.1.6",
   "channel": "stable",
-  "tag": "v4.1.5",
-  "published_at": "2026-12-10T12:56:14Z",
-  "notes": "## 新增\r\n\r\n- 设置面板「通用」分组底部新增「重置全部配置为默认值」按钮：首次点击进入二次确认，再次点击后遍历全部配置项恢复默认值并立即写盘\r\n- 仅重置设置项，作品记录、授权状态与公钥等独立文件不受影响；切换分组或关闭面板会自动解除确认态",
+  "tag": "v4.1.6",
+  "published_at": "2026-12-10T13:12:15Z",
+  "notes": "## 变更\r\n\r\n- AI 线稿模型改为独立下载：安装包不再内置 `lineart_anime` / `linedistiller`（约 260MB），插件启动后自动检查当前所选模型，缺失时在后台下载，不阻塞游戏\r\n- 模型下载复用设置面板「更新」分组的 CDN 模式与自定义 CDN 地址，逐源校验文件大小与 SHA256，失败自动切换下一个来源\r\n- 正式版发布不再拉取 LFS 模型，zip 与 exe 安装器体积显著减小；模型发布源保留在 `third_party/ncnn-models`，由 `Publish Models` 工作流上传到发布仓库固定 `models-v1` Release\r\n- 文档同步说明模型自动下载与手动放置位置（`BepInEx\\config\\DGHelper\\models`）",
   "platforms": {
     "windows-x64": {
-      "asset": "DGHelper_win-x64_4.1.5.zip",
-      "size": 252497013,
-      "sha256": "f38728991739c90a77f3cb01a12ca5da0c05f0efa1edf3a2fe4da2636f3044bd",
-      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.1.5/DGHelper_win-x64_4.1.5.zip"
+      "asset": "DGHelper_win-x64_4.1.6.zip",
+      "size": 11102869,
+      "sha256": "5e9ff8ae553eaf046ceb9ad2d2843c8e8bbcc6c8588e27d2760b734537476260",
+      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.1.6/DGHelper_win-x64_4.1.6.zip"
     }
   }
 }
