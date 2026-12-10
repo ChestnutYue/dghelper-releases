@@ -1,15 +1,15 @@
 {
-  "version": "4.1.6",
+  "version": "4.2.0",
   "channel": "stable",
-  "tag": "v4.1.6",
-  "published_at": "2026-12-10T13:12:15Z",
-  "notes": "## 变更\r\n\r\n- AI 线稿模型改为独立下载：安装包不再内置 `lineart_anime` / `linedistiller`（约 260MB），插件启动后自动检查当前所选模型，缺失时在后台下载，不阻塞游戏\r\n- 模型下载复用设置面板「更新」分组的 CDN 模式与自定义 CDN 地址，逐源校验文件大小与 SHA256，失败自动切换下一个来源\r\n- 正式版发布不再拉取 LFS 模型，zip 与 exe 安装器体积显著减小；模型发布源保留在 `third_party/ncnn-models`，由 `Publish Models` 工作流上传到发布仓库固定 `models-v1` Release\r\n- 文档同步说明模型自动下载与手动放置位置（`BepInEx\\config\\DGHelper\\models`）",
+  "tag": "v4.2.0",
+  "published_at": "2026-12-10T14:13:08Z",
+  "notes": "## 变更\r\n\r\n- 新增「通用 → 网络代理」：可选「跟随系统」或「直连」，统一控制更新清单、更新包、模型清单、模型下载、联网搜图接口、图片下载与翻译请求；TUN / 虚拟网卡模式的加速器仍由系统路由接管\r\n- 线稿模型下载板块移至「更新」分组顶部，显示模型合计大小、状态、进度与百分比；支持暂停 / 继续（HTTP Range 断点续传）与取消\r\n- 修复模型下载完成后写入句柄未关闭导致 `Sharing violation` 的失败；下载失败后会保留半截文件供续传，取消时清理\r\n- 联网搜图改用长连接、共享 Cookie 并提高连接数；必应请求补齐 `Accept` / `Accept-Language` / `Referer`，首批不足一屏时自动继续取页\r\n- 原图下载失败时，所有图源统一回退缩略图，减少必应第三方图床 403 导致的「下载失败」\r\n- 联网默认 User-Agent 保持标准桌面 Chrome；旧 `DGHelper/` 前缀 UA 在启动时自动替换",
   "platforms": {
     "windows-x64": {
-      "asset": "DGHelper_win-x64_4.1.6.zip",
-      "size": 11102869,
-      "sha256": "5e9ff8ae553eaf046ceb9ad2d2843c8e8bbcc6c8588e27d2760b734537476260",
-      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.1.6/DGHelper_win-x64_4.1.6.zip"
+      "asset": "DGHelper_win-x64_4.2.0.zip",
+      "size": 11114323,
+      "sha256": "9942fb60890dce74c7821b4e7e9d75701946492b59163803ec5ee43f82cf89d9",
+      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.2.0/DGHelper_win-x64_4.2.0.zip"
     }
   }
 }
