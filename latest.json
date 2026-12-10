@@ -1,15 +1,15 @@
 {
-  "version": "4.1.4",
+  "version": "4.1.5",
   "channel": "stable",
-  "tag": "v4.1.4",
-  "published_at": "2026-12-10T11:06:35Z",
-  "notes": "## 变更\r\n\r\n- 联网搜图的默认 User-Agent 由自定义插件标识改为标准桌面浏览器标识（Windows Chrome UA），避免部分图源 / CDN 拦截非浏览器 UA\r\n- 已有配置文件中的旧默认值不会自动改写；需要生效时可在 F2 设置的「联网搜图」中把 UserAgent 改回默认值，或删除配置文件重新生成",
+  "tag": "v4.1.5",
+  "published_at": "2026-12-10T12:56:14Z",
+  "notes": "## 新增\r\n\r\n- 设置面板「通用」分组底部新增「重置全部配置为默认值」按钮：首次点击进入二次确认，再次点击后遍历全部配置项恢复默认值并立即写盘\r\n- 仅重置设置项，作品记录、授权状态与公钥等独立文件不受影响；切换分组或关闭面板会自动解除确认态",
   "platforms": {
     "windows-x64": {
-      "asset": "DGHelper_win-x64_4.1.4.zip",
-      "size": 252495655,
-      "sha256": "42946120e16af773b66c778fa6ce7ae1948bf853f65de3eda062f52b39d5ecdf",
-      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.1.4/DGHelper_win-x64_4.1.4.zip"
+      "asset": "DGHelper_win-x64_4.1.5.zip",
+      "size": 252497013,
+      "sha256": "f38728991739c90a77f3cb01a12ca5da0c05f0efa1edf3a2fe4da2636f3044bd",
+      "url": "https://github.com/ChestnutYue/dghelper-releases/releases/download/v4.1.5/DGHelper_win-x64_4.1.5.zip"
     }
   }
 }
